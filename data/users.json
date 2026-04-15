@@ -1,0 +1,56 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John",
+      "surname": "Doe",
+      "email": "john@gmail.com",
+      "issuedBook": "1",
+      "issuedDate": "04/01/2022",
+      "returnDate": "05/01/2022",
+      "subscriptionType": "Premium",
+      "subscriptionDate": "04/01/2022"
+    },
+    {
+      "id": "2",
+      "name": "Jane",
+      "surname": "Doe",
+      "email": "jane@gmail.com",
+      "issuedBook": "2",
+      "issuedDate": "01/07/2021",
+      "returnDate": "01/10/2021",
+      "subscriptionType": "Basic",
+      "subscriptionDate": "03/01/2022"
+    },
+    {
+      "id": "3",
+      "name": "Amit",
+      "surname": "Sharma",
+      "email": "amit@gmail.com",
+      "issuedBook": "3",
+      "issuedDate": "10/02/2023",
+      "returnDate": "20/02/2023",
+      "subscriptionType": "Premium",
+      "subscriptionDate": "01/02/2023"
+    },
+    {
+      "id": "4",
+      "name": "Priya",
+      "surname": "Singh",
+      "email": "priya@gmail.com",
+      "subscriptionType": "Standard",
+      "subscriptionDate": "10/03/2023"
+    },
+    {
+      "id": "5",
+      "name": "Rahul",
+      "surname": "Verma",
+      "email": "rahul@gmail.com",
+      "issuedBook": "5",
+      "issuedDate": "05/04/2023",
+      "returnDate": "15/04/2023",
+      "subscriptionType": "Basic",
+      "subscriptionDate": "01/04/2023"
+    }
+  ]
+}

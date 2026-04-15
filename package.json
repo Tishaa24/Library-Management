@@ -1,0 +1,26 @@
+{
+  "name": "library-management",
+  "version": "1.0.0",
+  "description": "This is a library management API Backend for the management of users and the books.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev" :"nodemon index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Tishaa24/Library-Management.git"
+  },
+  "author": "Tisha Singla",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Tishaa24/Library-Management/issues"
+  },
+  "homepage": "https://github.com/Tishaa24/Library-Management#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
